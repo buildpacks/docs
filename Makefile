@@ -4,12 +4,6 @@ GITHUB_TOKEN?=
 SERVE_PORT=1313
 BASE_URL?=
 
-ifndef BASE_URL
-ifdef GITPOD_WORKSPACE_URL
-BASE_URL=$(shell echo "$(GITPOD_WORKSPACE_URL)" | sed -r 's;^([^/]*)//(.*);\1//$(SERVE_PORT)-\2;')
-endif
-endif
-
 GITHUB_API_OPTS:=
 ifdef GITHUB_TOKEN
 GITHUB_API_OPTS+=-H "Authorization: token $(GITHUB_TOKEN)"
