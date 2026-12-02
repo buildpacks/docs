@@ -1,0 +1,26 @@
+version: 3
+
+paths:
+  exclude:
+    - tools
+
+# License review
+#
+# The only dependency manifest in this repository is tools/go.mod, which pulls
+# in Hugo and pack as build-time tools. Nothing from that dependency graph is
+# distributed as part of the published site.
+#
+# The project accepts the following licenses in that graph:
+#
+#   MPL-2.0 (file-level copyleft; we use these modules unmodified)
+#     - github.com/hashicorp/golang-lru/v2              (via Hugo)
+#     - github.com/makeworld-the-better-one/dither/v2    (via Hugo)
+#     - github.com/cyphar/filepath-securejoin            (BSD-3-Clause and MPL-2.0, via pack/Docker)
+#     - cyphar.com/go-pathrs                             (via pack/Docker)
+#
+#   Unlicense (public-domain dedication)
+#     - github.com/BurntSushi/locker                     (via Hugo)
+#
+# .fossa.yml cannot approve licenses. We are comfortable with the above licenses,
+# and we will continue to monitor the dependency graph for any changes that may require
+# additional review.
