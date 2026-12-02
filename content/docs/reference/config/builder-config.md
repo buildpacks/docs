@@ -105,12 +105,14 @@ The schema is as follows:
     > at the time of `pack`'s release. In other words, for a particular version of `pack`, this default
     > will not change despite new lifecycle versions being released.
 
+  <!-- vale Google.Parens = NO -->
+
 - #### `targets` _(list, optional)_
 
-  A list of platforms to create the builder for. When more than one target is specified, the builder must be published to a registry
-  (`pack builder create --publish`) and an image index referencing the builder image for each platform is created.
-  The `--target` flag of `pack builder create` overrides this list. Each target has the following fields, all optional
-  (though at least one should be provided):
+  A list of platforms to create the builder for. To create a builder for more than one platform, publish it to a registry with
+  `pack builder create --publish`, which creates an image index that references the builder image for each platform.
+  The `--target` flag of `pack builder create` overrides this list. Each target has the following fields, which are all optional,
+  but you should provide at least one:
 
   - **`os`** _(string, optional)_\
     The operating system name, for example `linux`.
@@ -123,6 +125,8 @@ The schema is as follows:
 
   - **`distros`** _(list, optional)_\
     A list of operating system distributions, each with a **`name`** and a **`version`**.
+
+  <!-- vale Google.Parens = YES -->
 
 - #### `build.env` _(optional)_
 

@@ -106,7 +106,7 @@ We're sure you'll be able to create more useful builders.
 
 ### 5. Create a multi-platform builder
 
-A builder can be created for more than one platform (for example `linux/amd64` and `linux/arm64`).
+You can create a builder for more than one platform, such as `linux/amd64` and `linux/arm64`.
 When you publish a multi-platform builder, `pack` creates one builder image per platform and an
 [image index](https://github.com/opencontainers/image-spec/blob/main/image-index.md) that references them all,
 so that platforms pulling the builder get the image that matches their architecture.
@@ -133,11 +133,11 @@ pack builder create registry.example.com/my-org/my-builder:resolute --config ./b
   --target linux/amd64 --target linux/arm64
 ```
 
-> **NOTE:** Multi-platform builders must be published to a registry with `--publish`. Without it, `pack` exports the builder to the local
-> Docker daemon, which can only hold an image for a single platform, so only one target is allowed.
+> **NOTE:** `pack` only creates a multi-platform builder when you publish it to a registry with `--publish`. Without it, `pack` exports
+> the builder to the local Docker daemon, which can only hold an image for a single platform.
 
 If your registry doesn't allow overwriting existing tags, add `--append-image-name-suffix` to push each platform-specific builder
-using an `[os]-[arch]` suffix in the tag (for example, `my-builder:resolute-linux-amd64`) before the image index is created.
+using an `[os]-[arch]` suffix in the tag, such as `my-builder:resolute-linux-amd64`, before `pack` creates the image index.
 
 For the full list of options of a target, such as `variant` and `distros`, see the [builder config][builder-config] reference.
 
