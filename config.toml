@@ -79,14 +79,19 @@ featureKatacoda = false
   weight     = 2
 
   [[menu.footer2]]
-  name       = "Twitter"
-  url        = "https://twitter.com/buildpacks_io"
+  name       = "LinkedIn"
+  url        = "https://www.linkedin.com/showcase/buildpacks/"
   weight     = 3
+
+  [[menu.footer2]]
+  name       = "X"
+  url        = "https://x.com/buildpacks_io"
+  weight     = 4
 
   [[menu.footer2]]
   name       = "GitHub"
   url        = "https://github.com/buildpacks"
-  weight     = 4
+  weight     = 5
 
 [security]
   enableInlineShortcodes = false

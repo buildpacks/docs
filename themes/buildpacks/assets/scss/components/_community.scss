@@ -164,6 +164,14 @@ Community
         background-image: url('/images/stackoverflow-mark.svg');
       }
 
+      &__icon--linkedin {
+        background-image: url('/images/linkedin-mark.svg');
+      }
+
+      &__icon--x {
+        background-image: url('/images/x-mark.svg');
+      }
+
       &__name {
         font-weight: 600;
         line-height: 1.2;
