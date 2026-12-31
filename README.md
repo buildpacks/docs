@@ -33,7 +33,7 @@ Thanks for your interest in the Cloud Native Buildpacks project; your contributi
 
 ## Stay Updated
 
-To get the latest updates on the project, follow us on [X](https://twitter.com/buildpacks_io), check out our [blog](https://medium.com/buildpacks), or join our [mailing list](https://lists.cncf.io/g/cncf-buildpacks).
+To get the latest updates on the project, follow us on [LinkedIn](https://www.linkedin.com/showcase/buildpacks/) and [X](https://x.com/buildpacks_io), check out our [blog](https://medium.com/buildpacks), or join our [mailing list](https://lists.cncf.io/g/cncf-buildpacks).
 
 
 ## License
