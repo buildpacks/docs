@@ -141,7 +141,7 @@
 </style>
 
 {{- /* Collect events in order of their most recent talk (data is listed newest first) */ -}}
-{{- $talks := $.Site.Data.talks -}}
+{{- $talks := hugo.Data.talks -}}
 {{- $fallbackEvent := "Other events" -}}
 {{- $events := slice -}}
 {{- range $talks -}}

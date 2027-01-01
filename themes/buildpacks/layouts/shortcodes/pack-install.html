@@ -5,7 +5,7 @@
 
 <div class="tabbable">
   <ul class="nav nav-tabs mx-0">
-    {{ range $os := $.Site.Data.pack.install }}
+    {{ range $os := hugo.Data.pack.install }}
       {{ $cssClasses := "" }}
       {{ if $os.default }}
         {{ $cssClasses = "active" }}
@@ -14,7 +14,7 @@
     {{ end }}
   </ul>
   <div class="tab-content">
-    {{ range $os := $.Site.Data.pack.install }}
+    {{ range $os := hugo.Data.pack.install }}
       {{ $cssClasses := "" }}
       {{ if $os.default }}
         {{ $cssClasses = "active in show" }}

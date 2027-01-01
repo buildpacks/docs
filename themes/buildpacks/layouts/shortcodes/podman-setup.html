@@ -1,6 +1,6 @@
 <div class="tabbable">
   <ul class="nav nav-tabs mx-0">
-    {{ range $os := $.Site.Data.podman.setup }}
+    {{ range $os := hugo.Data.podman.setup }}
       {{ $cssClasses := "" }}
       {{ if $os.default }}
         {{ $cssClasses = "active" }}
@@ -9,7 +9,7 @@
     {{ end }}
   </ul>
   <div class="tab-content">
-    {{ range $os := $.Site.Data.podman.setup }}
+    {{ range $os := hugo.Data.podman.setup }}
       {{ $cssClasses := "" }}
       {{ if $os.default }}
         {{ $cssClasses = "active in show" }}
