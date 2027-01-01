@@ -93,7 +93,7 @@ pack extension package my-extension:0.0.1 \
   --tag my-extension:stable
 ```
 
-> **NOTE:** Use `--tag` only with images, not `.cnb` files.
+> Use `--tag` only with images, not `.cnb` files.
 
 ### 5. Package your buildpack as a file
 
