@@ -82,6 +82,18 @@ pack builder create my-builder:resolute --config ./builder.toml
 
 > **TIP:** `builder create` has a `--publish` flag that can be used to publish the generated builder image to a registry.
 
+To create the same single-platform builder image with an extra name,
+use this command instead. Add `--tag` with a full `image:tag` or
+`repository/image:tag` reference:
+
+```bash
+pack builder create my-builder:resolute \
+  --config ./builder.toml \
+  --tag my-builder:stable
+```
+
+Repeat `--tag` for each additional name.
+
 **Congratulations!** You've got a custom builder.
 
 ### 3. Use your builder
