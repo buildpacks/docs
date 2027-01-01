@@ -72,6 +72,25 @@ You may now use standard `docker push` to host your buildpack on any OCI registr
 
 Alternatively, you can run `pack buildpack package` with `--publish` to publish it directly to the registry.
 
+To give the same single-platform image more than one name, repeat the `--tag` flag. Each value is a full reference, either `image:tag` or `repository/image:tag`, and no additional build is needed:
+
+```shell script
+pack buildpack package my-buildpack:1.2.0 \
+  --config ./package.toml \
+  --tag my-buildpack:1.2 \
+  --tag my-buildpack:stable
+```
+
+Image extensions work the same way. For example, using the `curl` extension from the cloned `samples` repo:
+
+```shell script
+pack extension package my-extension:0.0.1 \
+  --path ./samples/extensions/curl \
+  --tag my-extension:stable
+```
+
+> **NOTE:** `--tag` applies to images, not to `.cnb` files. Image tags are also independent of the `version` in `buildpack.toml`; adding a tag does not change that version.
+
 ### 5. Package your buildpack as a file
 
 You can also run `buildpack package` with a `--format file` flag to save the packaged buildpack as a local file.
